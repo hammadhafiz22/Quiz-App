@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Night layers -->
+  <div class="stars"></div>
+  <div class="moon">🌙</div>
+
+  <!-- Day layers -->
+  <div class="clouds"></div>
+  <div class="birds"></div>
+  <div class="sun">☀️</div>
+
+  <div class="container">
+    <div id="userInfoScreen" class="screen active">
+      <div class="header">
+        <h1>Web Development Quiz</h1>
+        <button class="theme-toggle" onclick="toggleTheme()">Dark Mode</button>
+      </div>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+      <button class="btn" onclick="saveUserInfo()">Continue to Subject Selection</button>
+
+      
+    </div>
+
+    <!-- <div class="subject-card" onclick="selectSubject('html')">...</div>
+<div class="subject-card" onclick="selectSubject('css')">...</div>
+<div class="subject-card" onclick="selectSubject('javascript')">...</div> -->
+
+
+    <div id="subjectScreen" class="screen">
+      <div class="header">
+        <h1>Web Development Quiz</h1>
+        <button class="theme-toggle" onclick="toggleTheme()">Dark Mode</button>
+      </div>
+      <h2>Choose Your Quiz Subject</h2>
+      <div class="subject-grid">
+        <div class="subject-card" onclick="selectSubject('html')">
+          <div class="subject-icon html-icon">HTML</div>
+          <h3>HTML Quiz</h3>
+          <p>15 questions on HTML fundamentals</p>
+        </div>
+        <div class="subject-card" onclick="selectSubject('css')">
+          <div class="subject-icon css-icon">CSS</div>
+          <h3>CSS Quiz</h3>
+          <p>15 questions on CSS styling</p>
+        </div>
+        <div class="subject-card" onclick="selectSubject('javascript')">
+          <div class="subject-icon js-icon">JS</div>
+          <h3>JavaScript Quiz</h3>
+          <p>15 questions on JavaScript programming</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+ 
+
+
+  
+
+</body>
+<script src="js.js"></script>
+</html>
